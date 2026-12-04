@@ -21,7 +21,7 @@ intro: >
   events), then mainly for questions and advice.
 
 
-  We have a new Arduino course in the planning !
+  **We have a new Arduino course in the planning !**
 
   It is in January / March 2027. See our [arduino](/en/arduino/) page for
   details.
@@ -46,7 +46,7 @@ Email <info@fablabwag.nl> for upcoming course dates.
 
 ## Volunteers wanted
 
-FabLab Wageningen is run by volunteers, young and old, with a creative, technical or teaching background. We teach courses and workshops, maintain the machines, help our members and look after the website. No experience needed.
+FabLab Wageningen is run by volunteers, young and old, with a creative, technical or teaching background. We teach courses and workshops, maintain the machines, help our members and look after the website. Anyone with affinity with the maker-scene is welcome.
 
 Drop by during the open drop-in or email <info@fablabwag.nl>.
 
