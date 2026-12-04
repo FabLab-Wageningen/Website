@@ -21,7 +21,7 @@ intro: >
   events), then mainly for questions and advice.
 
 
-  **We have a new Arduino course in the planning !**
+  **We have a new Arduino course in the planning !**  
 
   It is in January / March 2027. See our [arduino](/en/arduino/) page for
   details.
