@@ -1,15 +1,11 @@
 ---
-title: FabLab Wageningen
 permalink: /
 key: home
 template: home.html
 aliases:
   - /fablab/
-summary: FabLab Wageningen is een werkplaats voor iedereen, met lasersnijder,
-  snijplotter, 3D-printers en CNC-machines.
 hero_image: /images/photos/home-hero.jpg
-machines_title: Onze machines
-dates_title: Komende open inloop en evenementen
+title: FabLab Wageningen
 intro: >
   FabLab Wageningen is een werkplaats voor iedereen. Met digitaal gestuurde
   machines zoals een lasersnijder, een snijplotter, 3D-printers en CNC-machines
@@ -23,6 +19,17 @@ intro: >
 
   Elke woensdag van 14:00 tot 18:00 (tijdens de ‘Starthub’ netwerk-events) zijn
   we er ook, dan vooral voor vragen en advies.
+
+
+  We hebben een nieuwe Arduino cursus gepland !
+
+  De cursus is van jjanuari tot maart 2027. Zie onze [arduino](/arduino/) pagina
+  voor details.
+machines_title: Onze machines
+dates_title: Komende open inloop en evenementen
+summary: >-
+  FabLab Wageningen is een werkplaats voor iedereen, met lasersnijder,
+  snijplotter, 3D-printers en CNC-machines.
 ---
 ## Lid worden
 
