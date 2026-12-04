@@ -21,7 +21,7 @@ intro: >
   we er ook, dan vooral voor vragen en advies.
 
 
-  We hebben een nieuwe Arduino cursus gepland !  
+  **We hebben een nieuwe Arduino cursus gepland !**  
 
   De cursus is van januari tot maart 2027. Zie onze [arduino](/arduino/) pagina
   voor details.
@@ -46,7 +46,7 @@ Mail naar <info@fablabwag.nl> voor de komende cursusdata.
 
 ## Vrijwilligers gezocht
 
-FabLab Wageningen draait op vrijwilligers, jong en oud, met een creatieve, technische of onderwijsachtergrond. We geven cursussen en workshops, onderhouden de machines, helpen onze leden en houden de website bij. Ervaring is niet nodig.
+FabLab Wageningen draait op vrijwilligers, jong en oud, met een creatieve, technische of onderwijsachtergrond. We geven cursussen en workshops, onderhouden de machines, helpen onze leden en houden de website bij. Iedereen met affiniteit met de maker-scene is welkom.
 
 Kom langs tijdens de open inloop of mail naar <info@fablabwag.nl>.
 
