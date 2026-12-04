@@ -1,10 +1,10 @@
 ---
-title: Arduino
-permalink: /en/arduino/
-key: arduino
 aliases:
   - /en/fablab-2/arduino/
   - /en/fablab/arduino/
+title: Arduino
+permalink: /en/arduino/
+key: arduino
 ---
 ![](/images/photos/arduino-led.png)
 
@@ -12,7 +12,7 @@ aliases:
 
 We already organised more than ten (!) 8-week courses, given by Arthur Rep, a local expert. They proved so popular and the feedback was so positive that we bring it back on popular demand. See for details below.
 
-### The next Arduino course is scheduled for Autumn 2026. This course is fully booked now. We hope for a new one in Spring 2027.
+### The next Arduino course is scheduled for Spring 2027.
 
 **What do we do?**
 
@@ -24,7 +24,7 @@ We use a popular microcontroller: the Arduino Nano. It is cheap and has many pos
 
 **When and where?**
 
-The course consists of 8 Tuesday evenings from 20:00-22:00 h, onOctober 6th, 13th and 27th, November 3rd, 10th, 17th and 24th and December 1st (2026).  
+The course consists of 8 Wednesday evenings from 20:00-22:00 h, on Jamuary 27th, February 3rd, 10th and 17th (24 is a holiday date) and March 3rd, 10th, 17th and 24th (2027).  
 The course takes place in the FabLab.
 
 **What do you have to take with you and what does it cost?**
@@ -33,4 +33,4 @@ The costs for the eight evenings are €120 for FabLab subscribers and €180 fo
 
 **Sign Up**
 
-Send an e-mail with your name and details to **<onecue@chello.nl>** or <info@fablabwag.nl> and transfer the course fee to NL60 TRIO 0254 7015 58 of Stichting FabLab Wageningen, stating ‘Beginner’s course Arduino’ and your name.
+Send an e-mail with your name and details to <info@fablabwag.nl> and transfer the course fee to NL60 TRIO 0254 7015 58 of Stichting FabLab Wageningen, stating ‘Beginner’s course Arduino’ and your name.
