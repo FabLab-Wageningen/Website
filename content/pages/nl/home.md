@@ -21,9 +21,9 @@ intro: >
   we er ook, dan vooral voor vragen en advies.
 
 
-  We hebben een nieuwe Arduino cursus gepland !
+  We hebben een nieuwe Arduino cursus gepland !  
 
-  De cursus is van jjanuari tot maart 2027. Zie onze [arduino](/arduino/) pagina
+  De cursus is van januari tot maart 2027. Zie onze [arduino](/arduino/) pagina
   voor details.
 machines_title: Onze machines
 dates_title: Komende open inloop en evenementen
