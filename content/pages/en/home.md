@@ -1,13 +1,9 @@
 ---
-title: FabLab Wageningen
 permalink: /en/
 key: home
 template: home.html
-summary: FabLab Wageningen is a workshop for everyone, with a laser cutter,
-  vinyl cutter, 3D printers and CNC machines.
 hero_image: /images/photos/home-hero.jpg
-machines_title: Machines
-dates_title: Upcoming open workshops & events
+title: FabLab Wageningen
 intro: >
   FabLab Wageningen is a workshop for everyone. With digitally controlled
   machines such as a laser cutter, a vinyl cutter, 3D printers, and CNC
@@ -23,6 +19,17 @@ intro: >
 
   We are also present every Wednesday 14:00 -18:00 (during ‘Starthub’ network
   events), then mainly for questions and advice.
+
+
+  We have a new Arduino course in the planning !
+
+  It is in January / March 2027. See our [arduino](/en/arduino/) page for
+  details.
+machines_title: Machines
+dates_title: Upcoming open workshops & events
+summary: >-
+  FabLab Wageningen is a workshop for everyone, with a laser cutter, vinyl
+  cutter, 3D printers and CNC machines.
 ---
 ## Become a member
 
