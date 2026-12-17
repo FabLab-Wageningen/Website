@@ -24,7 +24,9 @@ intro: >
   **We have a new Arduino course in the planning !**  
 
   It is in January / March 2027. See our [arduino](/en/arduino/) page for
-  details.
+  details.  
+
+  Update: we are already full ! Thank you, rapid reactors.
 machines_title: Machines
 dates_title: Upcoming open workshops & events
 summary: >-
