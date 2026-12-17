@@ -26,7 +26,7 @@ intro: >
   De cursus is van januari tot maart 2027. Zie onze [arduino](/arduino/) pagina
   voor details.  
 
-  Update : we zittenl al vol ! Bedankt, vlotte deelnemers.
+  Update : we zitten al vol ! Bedankt, vlotte deelnemers.
 machines_title: Onze machines
 dates_title: Komende open inloop en evenementen
 summary: >-
